@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube do Relaxamento</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f8f5;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(to right, #7fd1ae, #57a773);
+      padding: 40px;
+      text-align: center;
+      color: white;
+      animation: fadeIn 2s ease-in;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 18px;
+    }
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #7fd1ae;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+      animation: fadeIn 1.5s ease-in;
+    }
+    section h2 {
+      text-align: center;
+      color: #57a773;
+      margin-bottom: 30px;
+    }
+    .frases {
+      font-size: 22px;
+      text-align: center;
+      font-style: italic;
+      line-height: 1.6;
+      color: #444;
+      transition: opacity 1s;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+    iframe {
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      width: 100%;
+      height: 250px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="inicio">
+    <h1>🌿 Clube do Relaxamento</h1>
+    <p>Um espaço para paz, tranquilidade e bem-estar</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#frases">Frases</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#videos">Vídeos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- Frases Relaxantes -->
+  <section id="frases">
+    <h2>✨ Frases que acalmam</h2>
+    <div class="frases" id="fraseDoDia">
+      <!-- frase aparece via JS -->
+    </div>
+  </section>
+
+  <!-- Galeria de Imagens -->
+  <section id="galeria">
+    <h2>📸 Galeria Relaxante</h2>
+    <div class="galeria">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Mar tranquilo">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Montanhas e lago">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Floresta verde">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nascer do sol">
+      <img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63" alt="Flores do campo">
+      <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6" alt="Pôr do sol na praia">
+    </div>
+  </section>
+
+  <!-- Vídeos Relaxantes -->
+  <section id="videos">
+    <h2>🎵 Vídeos Relaxantes</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/1ZYbU82GVz4" title="Música Relaxante" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/2OEL4P1Rz04" title="Som da Natureza" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/aXYtJB7Qslk" title="Piano Relaxante" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>📩 Contato</h2>
+    <p style="text-align:center;">Entre em contato para participar do nosso clube!</p>
+    <p style="text-align:center;"><strong>Email:</strong> relax@clube.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Clube do Relaxamento | Desenvolvido com 🌿 e ☀️</p>
+  </footer>
+
+  <script>
+    // Frases aleatórias
+    const frases = [
+      "“A calma é a chave para abrir todas as portas.”",
+      "“Respire fundo e deixe a paz entrar.”",
+      "“O silêncio é a linguagem da alma.”",
+      "“Seja como a água: tranquila, fluida e essencial.”",
+      "“A paz vem de dentro, não a procure fora.”",
+      "“Respirar é a forma mais simples de voltar ao equilíbrio.”",
+      "“Sua mente precisa de silêncio tanto quanto seu corpo precisa de descanso.”"
+    ];
+    const fraseDoDia = document.getElementById("fraseDoDia");
+    const aleatoria = frases[Math.floor(Math.random() * frases.length)];
+    fraseDoDia.innerText = aleatoria;
+  </script>
+
+</body>
+</html
